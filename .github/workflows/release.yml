@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   version:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-24.04-arm
     outputs:
       version: ${{ steps.v.outputs.version }}
       notes: ${{ steps.notes.outputs.notes }}
@@ -51,7 +51,7 @@ jobs:
         include:
           - os: windows-latest
             args: ""
-          - os: ubuntu-22.04
+          - os: ubuntu-24.04-arm
             args: ""
           - os: macos-latest
             args: "--target universal-apple-darwin"
